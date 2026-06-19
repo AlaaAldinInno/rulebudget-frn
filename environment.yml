@@ -1,0 +1,17 @@
+﻿name: rulebudget-frn
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.10
+  - "numpy<2.0"`r`n  - pandas
+  - scikit-learn
+  - scipy
+  - matplotlib
+  - pyyaml
+  - pytest
+  - pip
+  - pip:
+      - torch>=2.0
+      - wittgenstein==0.3.5
+

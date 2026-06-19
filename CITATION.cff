@@ -1,0 +1,10 @@
+﻿cff-version: 1.2.0
+title: "RuleBudget-FRN: Budgeted Fuzzy-Rule Distillation for Explainable Tabular Classification"
+message: "If you use this code, please cite the associated manuscript."
+type: software
+authors:
+  - family-names: Hajjar
+    given-names: Alaa Aldin
+repository-code: "https://github.com/AlaaAldinInno/rulebudget-frn"
+date-released: 2026-06-19
+license: MIT

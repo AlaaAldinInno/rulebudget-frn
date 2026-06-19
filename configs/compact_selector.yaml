@@ -1,0 +1,10 @@
+﻿compact_selector:
+  budgets: [20, 50]
+  selectors:
+    - GateTopB
+    - FidelityGreedy
+  selection_split: train
+  report_split: validation
+  confirmation_split: test
+  candidate_pool_size: 300
+  activation_threshold: 0.5

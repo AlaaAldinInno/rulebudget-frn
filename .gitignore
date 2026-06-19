@@ -1,0 +1,49 @@
+﻿__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.DS_Store
+
+# Generated outputs
+
+results/experiments/
+results/figures/
+results/tables/
+results/rules/
+results/logs/
+results/smoke/
+!results/README.md
+!results/.gitkeep
+
+# Data caches and local files
+
+data/raw/*
+data/processed/*
+data/local_datasets/*
+!data/README.md
+
+# Document/build artifacts
+
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.pdf
+*.tex
+
+# Local/private workspace artifacts
+
+private/
+local/
+scratch/
+tmp/
+*.zip
+Pasted*
+

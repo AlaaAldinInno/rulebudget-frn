@@ -1,0 +1,45 @@
+﻿project:
+  name: RuleBudget-FRN
+
+datasets:
+  include:
+    - breast_cancer
+    - diabetes_pima
+    - heart
+    - ionosphere
+    - sonar
+    - spambase
+    - banknote_authentication
+    - german_credit
+    - mushroom
+    - australian_credit
+  excluded:
+    wine_quality: reserved for multiclass diagnostics
+    adult: reserved for larger-scale/scalability diagnostics
+
+splits:
+  train: 0.6
+  validation: 0.2
+  test: 0.2
+  seeds: [0, 1, 2, 3, 4]
+
+model:
+  hidden_dim: 32
+  dropout: 0.1
+  epochs: 50
+  learning_rate: 0.01
+  weight_decay: 0.0001
+  alpha: 2.0
+  rule_selection_mode: topk
+  adaptive_budget_max: 200
+  lambda_budget: 0.001
+  lambda_sparse: 0.0001
+  lambda_rule_cls: 0.5
+  lambda_distill: 0.5
+  distill_temperature: 1.0
+
+rules:
+  max_candidate_rules: 20000
+  lengths: [1, 2]
+  exclude_same_source_feature_pairs: true
+  support_threshold: 0.5
